@@ -10,7 +10,6 @@ I'm a data scientist working across machine learning, analytics and GenAI. I lik
 
 #### GenAI
 
-- **[DealMate](https://github.com/manran03/DealMate)**: finds sales opportunities and backs each one with a quote from its source. Uses a graph database and a LangGraph agent, and has tests.
 - **[AI-Driven-Visualization_Agent](https://github.com/manran03/AI-Driven-Visualization_Agent)**: ask a database questions in plain English and get text, tables or charts.
 
 #### Tools and apps
